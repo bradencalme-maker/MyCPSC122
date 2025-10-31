@@ -131,7 +131,7 @@ int main()
  cout << lst1.Find(1) << endl;
  //End Test Find
 */
-
+/*
  //Test DeleteItem
  cout << "DeleteItem test" << endl;
  cout << "correct if prints 2,4,3,1,0 on subsequent lines" << endl;
@@ -142,9 +142,55 @@ int main()
  lst1.PutItemH(2);
  cout << lst1.DeleteItem(2) << endl;
  lst1.Print();
+*/
+/*
+ //Test InsertItem
+ cout << "InsertItem test" << endl;
+ cout << "correct if prints 5,4,3,2,1,0 than 5,4,3,2,1,0,5 than 5,4,3,5,2,1,0,5" << endl;
+ for (int i=0; i<5;i++)
+ {
+  lst1.PutItemH(i);
+ }
+ lst1.InsertItem(1, 5);
+ lst1.Print();
+ cout << endl;
+ lst1.InsertItem(7, 5);
+ lst1.Print();
+ cout << endl;
+ lst1.InsertItem(4, 5);
+ lst1.Print();
+*/
+/*
+ //Test Copy Constructor
+ cout << "Copy Constructor test" << endl;
+ cout << "correct if prints 4,3,2,1,0" << endl;
+ for (int i = 0; i < 5; i++)
+ {
+  lst1.PutItemH(i);
+ }
+ List list3(lst1);
+ list3.Print();
+*/
 
  delete lst2;
 
  cout << endl;
  return 0;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

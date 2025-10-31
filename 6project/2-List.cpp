@@ -17,6 +17,13 @@ List::List()
  //Hint: Traverse LstIn. For each node, keep track of the position and the item.
  //Use Inser (InsertItem(int pos,itemType itemIn) to add copy of what you've just read
  //to the list.  If you wrote Insert correctly, it should keep track of the tail pointer
+ length = 0;
+ node* cur = LstIn.head;
+ for(int i = 1; i <= LstIn.length; i++)
+ {
+  InsertItem(i, cur->item);
+  cur = cur->next;
+ }
 }
 
 
@@ -159,6 +166,7 @@ void List::DeleteItemT()
  delete del;
 }
 
+//DeleteItem
 int List::DeleteItem(itemType target)
 {
  node* prev;
@@ -197,6 +205,75 @@ int List::DeleteItem(itemType target)
 
  return num;
 }
+/*
+//InsertItem
+void List::InsertItem(int pos, itemType itemIn)
+{
+ node* temp = new node;
+ temp -> item = itemIn;
+ node* cur = head;
+ for (int i =1; i < pos-1; i++)
+ {
+  cur = cur -> next;
+ }
+ if (cur == head)
+ {
+  temp -> next = cur;
+  head = temp;
+ }
+ else if (pos > length)
+ {
+  cur -> next = temp;
+  temp -> next = NULL;
+  tail = temp;
+ }
+ else
+ {
+  temp -> next = cur -> next;
+  cur -> next = temp;
+ }
+ temp = NULL;
+ delete temp;
+ length++;
+}
+*/
+
+
+void List::InsertItem(int pos, itemType itemIn)
+{
+ node* temp = new node;
+ temp -> item = itemIn;
+ node* cur = head;
+ for (int i =1; i < pos-1; i++)
+ {
+  cur = cur -> next;
+ }
+ if (pos > length)
+ {
+  PutItemT(itemIn);
+ }
+ else if (cur == head)
+ {
+  PutItemH(itemIn);
+ }
+ else
+ {
+  temp -> next = cur -> next;
+  cur -> next = temp;
+  temp = NULL;
+  delete temp;
+  length++;
+ }
+}
+
+
+
+
+
+
+
+
+
 
 
 
