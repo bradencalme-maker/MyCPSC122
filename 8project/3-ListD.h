@@ -57,7 +57,7 @@ class ListD
    post: All nodes containing item have been deleted.  Returns the
          number of nodes that have been deleted. 
    */
-   int DeleteAll(itemType item);   
+   int DeleteAll(itemType const itemIn);   
 
    /*
    pre: ListD exists.
