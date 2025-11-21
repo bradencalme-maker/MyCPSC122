@@ -39,7 +39,7 @@ int main()
 
  //End of GetItemH test
 */
-/*
+
  //Test DeleteItemH
  cout << "DeleteItemH Test" << endl;
  for (int i = 0; i < 5; i++)
@@ -50,7 +50,7 @@ int main()
  lst1.DeleteItemH();
  lst1.Print();
  // End DeleteItemH test
-*/
+
 /*
  //Test GetLength
  cout << "GetLength Test" << endl;

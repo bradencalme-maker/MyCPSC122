@@ -54,11 +54,10 @@ itemType List::GetItemH()
 void List::DeleteItemH()
 {
 
- node* cur = head;     // creates two nodes one to follw the deleted and one to be one ahead
  node* del = head;
- cur = cur -> next;
+ head = head->next;
  del = NULL;
- head = cur;
+ delete del;
  length--;
 }
 
